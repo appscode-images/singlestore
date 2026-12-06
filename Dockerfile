@@ -8,7 +8,7 @@ FROM singlestore/node:$TAG
 # Switch to the root user to install packages
 USER root
 
-RUN dnf install -y mysql singlestoredb-studio singlestoredb-toolbox singlestore-client
+RUN dnf install -y mariadb singlestoredb-studio singlestoredb-toolbox singlestore-client
 
 
 RUN chown -R memsql:memsql /etc/singlestore
